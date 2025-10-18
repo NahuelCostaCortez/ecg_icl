@@ -1,0 +1,58 @@
+# Entorno virtual
+env/
+venv/
+ENV/
+.venv/
+
+# Plan del proyecto
+plan.md
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Directorios de distribución
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Entornos IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Outputs locales
+outputs/
+notebooks/.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Archivos temporales
+.tmp/
+tmp/
